@@ -186,6 +186,8 @@ const tour=n=>{const was=ts;ts=n;clearTimeout(aim);const t=$('#tour');document.b
 const guide=()=>{let g=0;try{g=localStorage.getItem('ready-guide');localStorage.setItem('ready-guide','1')}catch(e){}if(!g&&!W.raw&&ts<0)setTimeout(()=>{if(ts<0&&view=='overview'&&$('#modal').hidden)tour(0)},calm?200:900)};
 
 /* ---------- events ---------- */
+/* links out. inside another page (a preview, for example) new tabs can be blocked, so fall back to copying the address */
+document.addEventListener('click',e=>{const l=e.target.closest?.('a[href^="http"],a[href^="mailto:"]');if(!l)return;const u=l.getAttribute('href');if(u.startsWith('mailto:'))return void copy(u.slice(7),'Email address copied too');if(window.self===window.top)return;e.preventDefault();let w=null;try{w=window.open(u,'_blank')}catch(x){}if(w){try{w.opener=null}catch(x){}}else copy(u,'Links are blocked in this view, so the address is copied')});
 document.addEventListener('click',e=>{if(e.target.id=='modal')return close();if(e.target.closest('a[href^="#"]'))open=false;const b=e.target.closest('button,[data-open]');if(!b)return;const d=b.dataset;
  if('panel'in d)return pane(!panel);
  if(d.ok&&b.closest('.todo')){const li=b.closest('li');if(li.dataset.go)return;li.dataset.go=1;b.setAttribute('aria-checked','true');navigator.vibrate?.(12);setTimeout(()=>li.classList.add('bye'),calm?0:560);return setTimeout(()=>set(d.ok,'ok'),calm?0:820)}
