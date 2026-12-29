@@ -234,3 +234,5 @@ html.light .slide:not(.off):not(.mv) span{background-image:linear-gradient(100de
 .rn{padding:14px 0 16px;border-top:1px solid var(--line)}.rn p{margin:0 0 8px}
 @media(max-width:620px){.find1{padding:64px 20px}.fx{grid-template-columns:1fr;gap:40px}.fx>div>p:first-child{min-height:0}.fx b{font-size:21vw}.dots{gap:3px}}
 @media(prefers-reduced-motion:reduce){[data-in] .dots i{transform:none}}
+.qp small{display:block;font-size:16px;line-height:1.4;letter-spacing:-.01em;color:#bdb8b5;margin-bottom:8px}@media(max-width:620px){.qp small{font-size:15px;margin-bottom:5px}.qp b{margin-bottom:5px}.qb .qr{font-size:16px}.qb{gap:19px}}
+@media(max-width:620px){.qb:has(.qp){padding-top:66px;padding-bottom:18px;gap:14px}.qb:has(.qp) h1{font-size:29px}.qp{gap:8px}.qp a{padding:13px 16px;font-size:17px}}
