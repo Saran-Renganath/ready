@@ -236,3 +236,4 @@ html.light .slide:not(.off):not(.mv) span{background-image:linear-gradient(100de
 @media(prefers-reduced-motion:reduce){[data-in] .dots i{transform:none}}
 .qp small{display:block;font-size:16px;line-height:1.4;letter-spacing:-.01em;color:#bdb8b5;margin-bottom:8px}@media(max-width:620px){.qp small{font-size:15px;margin-bottom:5px}.qp b{margin-bottom:5px}.qb .qr{font-size:16px}.qb{gap:19px}}
 @media(max-width:620px){.qb:has(.qp){padding-top:66px;padding-bottom:18px;gap:14px}.qb:has(.qp) h1{font-size:29px}.qp{gap:8px}.qp a{padding:13px 16px;font-size:17px}}
+@media(min-width:621px){.qb:has(.qp){padding:80px 0 40px;gap:clamp(20px,3.4vh,40px)}.qb:has(.qp) h1{font-size:clamp(34px,3.7vw,56px);max-width:19em}}
