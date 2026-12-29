@@ -253,7 +253,7 @@ const TOUR=[
 ['announcement','Announcement: what you’ll tell people','A blog post and a short version, ready to edit. These four lines check that the important warnings are still in the text.','#rules'],
 ['videos','Videos: what to record','Five videos. For each one, you see what needs recording or changing for 1.5.0, and why.','.tb .tr'],
 ['questions','Questions: only your team knows','Your notes and help pages leave these 13 open. Write the answer here, and it shows on every edit that was waiting for it.','.tb .tr textarea','.tb .tr h3'],
-['signoff','Sign-off: a person says it’s ready','This stays locked until nothing is left to decide. Then you slide the coin, the key turns, and you can copy a summary for the team.','#sl']];
+['signoff','Sign-off: a person says it’s ready','This stays locked until everything is decided and a person has passed the ten must-pass answers. Then you slide the coin and the key turns.','#sl']];
 
 /* the opening question. [answer, what it leads to, page, words from that page] */
 const ASKFIRST={q:'A customer asks your AI: “I don’t want Magic Backups on my Passport Prime. Can I turn them off in Envoy?” What should it say?',a:[
