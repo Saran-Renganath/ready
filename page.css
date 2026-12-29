@@ -261,3 +261,4 @@ html.light .slide:not(.off):not(.mv) span{background-image:linear-gradient(100de
 .touring .chip .lnk{display:none}.touring:has(.stage.so) #bar::before{opacity:1}
 @media(max-height:520px) and (min-width:621px){.split{height:auto!important;min-height:0;align-items:start}.split .lst,.split .det{height:auto!important;max-height:none;overflow:visible}.split .fil{position:static}}
 @media(max-height:520px) and (min-width:621px){.split{grid-template-columns:minmax(290px,1fr) 1.1fr}.split .fil{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.split .lst{min-width:0}}
+.say1{white-space:pre-line;background:#232123;border-radius:4px 20px 20px 20px;padding:18px 20px;color:var(--ink);line-height:1.6;max-width:62ch}
