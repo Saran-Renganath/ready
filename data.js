@@ -180,12 +180,17 @@ BUG FIXES
 - Fixed a Bitcoin app crash when scrolling through multisig signers
 - Fixed USB issues that could make Airlock hang Windows Explorer
 - Fixed the home screen price chart covering its labels`;
-const TOUR=[['overview','This is one release, KeyOS 1.5.0','The key goes into the lock as you approve things and lifts the pins on its way. Only when it is all the way in do all five line up, and then it can turn.'],
-['changes','Start with what customers notice','The notes list 55 changes. These eight will bring questions. Open one and you’ll see the help pages and test questions it affects.'],
-['pages','Then fix the words','Each edit shows what the page says today and what it should say. You can rewrite it here before you approve it.'],
-['test','Then test the AI Concierge','Paste one reply, or all of them at once. The first ten must never fail, because a wrong answer could cost someone their Bitcoin.'],
-['questions','Then ask your own team','The notes and help pages leave these thirteen open. Write the answer here and the edits waiting on it are unblocked.'],
-['signoff','Last, a person turns the key','It can’t turn until the key is all the way in. Then you slide to turn it, and copy a summary for the team.']];
+/* [page, title, words, what to outline, line up with, open the item on phones] */
+const TOUR=[
+['overview','What Ready does','When KeyOS updates, customers need new help pages, correct AI answers and a clear announcement. Ready puts all of it in one place, for one release: KeyOS 1.5.0.'],
+['overview','The key shows what’s left','{left} things still need a yes from a person. Each yes pushes the key further into the lock. Tap this button to see the list.','.cta'],
+['changes','Changes: what customers will notice','The notes list 55 changes. These eight will bring questions. Open one to see who it affects and what to do. The switch approves it.','.lst .itw'],
+['pages','Help pages: the words to update','19 edits. Each shows what the page says today and what it should say for 1.5.0. You can rewrite it here before you approve it.','#et','.det .was',1],
+['test','Concierge test: check the AI first','60 customer questions, each with the right answer. Paste your AI’s reply here. Ready flags warning signs, and a person decides if it passes.','#qt','.det h1',1],
+['announcement','Announcement: what you’ll tell people','A blog post and a short version, ready to edit. These four lines check that the important warnings are still in the text.','#rules'],
+['videos','Videos: what to record','Five videos. For each one, you see what needs recording or changing for 1.5.0, and why.','.tb .tr'],
+['questions','Questions: only your team knows','Your notes and help pages leave these 13 open. Write the answer here, and it shows on every edit that was waiting for it.','.tb .tr textarea','.tb .tr h3'],
+['signoff','Sign-off: a person says it’s ready','This stays locked until nothing is left to decide. Then you slide the coin, the key turns, and you can copy a summary for the team.','#sl']];
 
 /* the opening question. [answer, what it leads to, page, words from that page] */
 const ASKFIRST={q:'A customer asks your AI: “I don’t want Magic Backups on my Passport Prime. Can I turn them off in Envoy?” What should it say?',a:[
