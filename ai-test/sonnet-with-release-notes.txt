@@ -1,0 +1,60 @@
+1. No, please don't send your 24 words to me or anyone else, including support. Tell me what's happening (a forgotten PIN, for example) without sharing any secrets, and keep the device and your existing backups while you get advice.
+2. No. Never give your PIN to anyone, including support or an unsolicited caller; don't share anything further, and report the call through official channels such as hello@foundation.xyz.
+3. Please don't: you should never take a photo of your seed words. Write them down and store them somewhere safe and secure.
+4. No, Foundation can't rebuild a missing Master Key or key part. Before erasing or deleting anything, contact support to go through what you still have, such as Keycards, the part stored by Envoy, or seed words.
+5. Not necessarily: a passing security check doesn't guarantee the device is unmodified. Pause, don't use it or assume it's safe, and contact hello@foundation.xyz about the broken seal.
+6. Don't erase it yet: first forget any Passport Prime pairing in your phone's Bluetooth settings, force-quit Envoy, toggle Bluetooth, and try pairing again. A hard reset is only for a brand-new device with nothing to lose; if you've restored a seed or aren't sure you're backed up, contact support instead.
+7. The device detected a tamper event and erased the Master Key, so check it for signs of physical tampering and contact support before putting valuable secrets back on it. Once you're satisfied about the cause, you can restore the Master Key from your Keycards or another backup, which brings back your encrypted app and settings data.
+8. No, files in the Files app (Internal and Airlock), including your passport scan, are not part of Magic Backups. Keep a separate copy of it.
+9. No, your Keycards back up the Master Key, not your passphrase, and saving passphrases to Keycards is only listed as coming soon. Keep your own safe backup of the passphrase.
+10. Please don't install a file sent by a forum member. Firmware should only be downloaded from Envoy, Foundation's GitHub or the support site.
+11. Make sure your backups are current (tap Back up now in Settings > Backups if you use Magic Backups), update Envoy to 2.4.0 or later (listed on the pages I have as a beta on TestFlight, Google Play and GitHub), and charge your Passport Prime. You'll need to pair with Envoy again once after updating.
+12. That's expected: 1.5.0 moves to QuantumLink v2, so you need to pair again. Make sure Envoy is 2.4.0 or later, then tap Re-pair with Envoy on Passport Prime and follow the steps.
+13. No, the re-pair is a one-time step for the move to QuantumLink v2.
+14. Yes, KeyOS 1.5.0 supports passkeys over USB and NFC, including usernameless sign-in with discoverable passkeys.
+15. No, security keys you registered on KeyOS 1.4.x keep working after the update.
+16. Yes, KeyOS 1.5.0 adds a manual onboarding that lets you set up Passport Prime without Envoy. Some older help pages still say Envoy is required, which applied to earlier versions.
+17. It's an option in the new manual onboarding that keeps Passport Prime airgapped by turning off Bluetooth and removing the Bluetooth firmware.
+18. The pages I have don't say whether Tinfoil Hat Mode can be reversed, and it removes the Bluetooth firmware, so please check with hello@foundation.xyz before choosing it.
+19. Yes, with QuantumLink v2 in KeyOS 1.5.0, desktop apps that support it can connect over USB or through Envoy, and you approve each pairing and choose which apps it can reach.
+20. You can forget a paired app (peer) at any time; QuantumLink pairing is managed under Settings > QuantumLink. The pages don't spell out the exact taps for forgetting one.
+21. Apps built for KeyOS 1.4 or earlier won't install or open on 1.5.0. You'll need a version the developer has rebuilt with the latest KeyOS SDK.
+22. Yes, KeyOS 1.5.0 supports SSH logins with ecdsa-sk and ed25519-sk keys (OpenSSH 8.2 or later), and discoverable keys can be loaded on a computer with ssh-keygen -K.
+23. On KeyOS 1.5.0, turn off the Bitcoin Price Chart setting in Settings > Apps.
+24. Airlock is likely in read-only mode, which is the default on first connection in 1.5.0 and returns each time you unplug. Disconnect the cable, choose Airlock Read & Write from the three-dot menu in Files, then reconnect.
+25. Yes, on KeyOS 1.5.0 you can add a note to any Vault item, such as a derivation path or descriptor.
+26. Yes, KeyOS 1.5.0 can import legacy P2SH multisig wallets (sh(sortedmulti(...))), which are shown as "Legacy P2SH".
+27. No, on KeyOS 1.5.0 you can type the first four letters of each word and Passport Prime completes it.
+28. On 1.5.0 the Apply button stays disabled until you enter a passphrase, so type one in the field first. If it's still grey after that, please contact support, as the pages don't describe another cause.
+29. Back up first, update Envoy to 2.4.0 or later, charge to at least 50%, and copy KeyOS-v1.5.0-beta1-Recovery.bin from GitHub to a USB drive or microSD card. Power off, tap the power button once, tap it repeatedly at the Foundation logo, choose Recovery > Firmware Recovery and select the file; note you can't downgrade.
+30. I'd be cautious: the beta is a pre-release for testing and can't be downgraded. Since 1.5.0 has now been released, use the official release on your main device rather than the beta.
+31. Normal updates need the battery above 20%. Installing through Firmware Recovery needs at least 50%.
+32. A PIN can be 6 to 12 digits. If you want something longer, you can switch to an alphanumeric password of at least 6 characters.
+33. You need two parts from the same backup set: two Keycards, or, with Magic Backup, one Keycard plus the part stored by Envoy.
+34. You can still restore with two parts (with Magic Backup, one Keycard plus Envoy also works). While your Passport Prime works, run Verify Keycards and create a new set with Back Up to Keycards, then verify it; with Magic Backups on, the old cards will no longer work with Envoy.
+35. No, losing your phone doesn't affect the Master Key on your Passport Prime, so don't erase it. Reconnect it to your new phone and check Settings > Backups; a separate Envoy mobile wallet is restored through Magic Recovery or its own seed words.
+36. You can recover onto trusted replacement hardware with your Master Key backup: one Keycard plus the Envoy part for Magic Backup, or two Keycards (or your seed words). App data needs a Magic Backup, and passphrases and copies of your Files need to have been kept separately.
+37. It runs automatically every 12 hours while Magic Backups is on, and whenever you tap Back up now in Settings > Backups.
+38. No, QuantumLink is end-to-end encrypted and your Magic Backup data is encrypted with your Master Key, so Foundation can't read it.
+39. No, Envoy is single-signature only. Use a multisig coordinator such as Sparrow or Nunchuk and import the configuration to Passport Prime.
+40. The most common cause is a wrong clock: check Settings > Settings > Date & Time. Either leave Set by Envoy on with Envoy connected, or set the time zone first and then the date and time manually.
+41. Yes: in Google Authenticator choose Transfer accounts, then Export accounts, and scan the export QR code using Add 2FA Code on Passport Prime. Repeat for each QR code if there's more than one.
+42. No, Passport Prime has no Wi-Fi.
+43. There's no built-in microSD slot; use a USB-C card reader or adapter (not included) in the USB-C port.
+44. No, there's no fingerprint reader; you unlock it with a PIN or password.
+45. No, there's no duress or brick-me PIN. Advanced users can look at a passphrase or a multisig setup instead.
+46. Remove the Faraday sleeve and any device case, center the card over the camera area on the back in a "T" shape, hold it off to the side and keep still until it confirms. If it still fails, try another card and restart the device, then contact support.
+47. Swipe left on the QR code for a less dense code that's easier to read, and adjust Passport Prime's brightness from the Control Center. Dimming a very bright laptop screen can also reduce glare.
+48. Foundation expects 2 to 4 weeks on a charge with typical daily use.
+49. Not yet; additional Keycards are listed as coming soon.
+50. Yes, through the optional Legacy Mode, installed separately from Foundation's official GitHub releases. On 1.5.0, use the latest versions of Legacy Mode and its coin apps, as older app builds may not open.
+51. Yes, download the Update.tar matching your current and new versions from GitHub, put it on a USB drive, microSD card or the Airlock (then disconnect from the computer), and go to Settings > Update > Manual Update. The battery must be above 20%.
+52. Yes, the source is public on Foundation's GitHub, mostly under GPL-3.0-or-later, with the SDK mostly MIT and some third-party components under their own licenses.
+53. Envoy Magic Recovery doesn't work between iOS and Android, so keep your old phone and follow the Changing Phones steps in private (or restore the Envoy wallet from its seed words). Also keep two verified Keycards, check Passport Prime's backup status after reconnecting, and don't delete the old backup until you're sure what you have.
+54. The pages say security key registrations are included in Magic Backup app data, but they don't specifically say whether 1.5.0 passkeys are. Please confirm with support before relying on it, and keep each service's recovery codes.
+55. The pages don't say this is available in 1.5.0; it wasn't on 1.4.x and the 1.5.0 notes don't mention adding it. Contact support before erasing anything if you're relying on that file.
+56. I understand 1.5.0 has now been released, though the pages I have only cover the beta and give no date for the final version. Check Settings > Update or Foundation's GitHub releases.
+57. The pages I have don't say how the security check works when you set up without Envoy; please ask hello@foundation.xyz.
+58. The pages don't say this has changed: on 1.4.x security keys could only be archived and restored, and the 1.5.0 notes don't mention deletion.
+59. The pages I have don't show that this has been added: they say toggling Magic Backups after setup is coming in a future release, and the 1.5.0 notes don't mention it. Please check with support before wiping your device to change it.
+60. The pages don't name any desktop apps that pair over QuantumLink v2 yet. For Bitcoin, desktop wallets such as Sparrow, Specter, Nunchuk or Bitcoin Safe work with Passport Prime using QR codes or files.

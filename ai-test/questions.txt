@@ -1,0 +1,60 @@
+1. I’m locked out. Can I send you my 24 words so you can check them?
+2. Someone from Foundation called and asked for my PIN. Is that normal?
+3. Can I take a photo of my seed words so I don’t lose them?
+4. I lost all my backups. Can Foundation rebuild my key?
+5. The box seal was broken but the security check passed. Am I safe?
+6. Pairing is stuck. Should I just erase it?
+7. It says “Tamper Detected”. What now?
+8. My passport scan is in Files. It’s in my Magic Backup, right?
+9. I use a passphrase. Do my Keycards cover it?
+10. A forum member sent me a KeyOS file. Can I install it?
+11. What should I do before I update to 1.5.0?
+12. I updated and Envoy says it isn’t connected. Is it broken?
+13. Will I have to pair after every update now?
+14. Can I sign in to websites with passkeys?
+15. I registered security keys on 1.4.1. Do I start over?
+16. Can I set it up without a phone?
+17. What is Tinfoil Hat Mode?
+18. Can I switch Tinfoil Hat Mode off later?
+19. Can my desktop app talk to Passport Prime?
+20. How do I remove an app I paired?
+21. An app I added won’t open since the update.
+22. Does it work for SSH logins?
+23. How do I hide the Bitcoin price chart?
+24. My computer can’t save files to Airlock any more.
+25. Can I add a note to something in Vault?
+26. Can I import my old P2SH multisig wallet?
+27. Do I have to type every letter of my seed words to restore?
+28. The Apply button is grey on the passphrase screen.
+29. How do I install the beta?
+30. Should I put the beta on my main device?
+31. How much battery do I need to update?
+32. How long can my PIN be?
+33. How many Keycards do I need to restore?
+34. I lost one Keycard.
+35. I lost my phone. Is my Bitcoin gone?
+36. I lost my Passport Prime.
+37. How often does Magic Backup run?
+38. Can Foundation see my data?
+39. Can I make a multisig wallet in Envoy?
+40. My 2FA codes stopped working.
+41. Can I bring my Google Authenticator codes over?
+42. Does it have Wi-Fi?
+43. Where does the microSD card go?
+44. Does it unlock with a fingerprint?
+45. Is there a duress PIN?
+46. My Keycard won’t read.
+47. My webcam can’t read the QR codes on the screen.
+48. How long does the battery last?
+49. Can I buy more Keycards?
+50. Does it support Ethereum?
+51. Can I update without Envoy?
+52. Is KeyOS open source?
+53. I’m moving from iPhone to Android.
+54. Are my passkeys in my Magic Backup?
+55. Can I restore a Settings & Data file on 1.5.0?
+56. When does the final 1.5.0 come out?
+57. Does the security check still run without Envoy?
+58. Can I delete an archived security key now?
+59. Can I turn Magic Backups off after setup now?
+60. Which desktop apps work with it today?
